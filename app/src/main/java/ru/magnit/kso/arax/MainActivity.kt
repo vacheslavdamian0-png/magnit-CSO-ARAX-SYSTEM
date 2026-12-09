@@ -473,8 +473,7 @@ private fun PaymentScreen(total: Int, onPay: () -> Unit, onBack: () -> Unit) {
                 Text("ОПЛАТА ПОКУПКИ", color = Ink, fontSize = 27.sp, fontWeight = FontWeight.Black)
                 Text("Демонстрационный режим · реальные платежи не выполняются", color = Muted)
                 Text(String.format(Locale("ru"), "%,d ₽", total).replace(',', ' '), color = MagnitRed, fontSize = 42.sp, fontWeight = FontWeight.Black)
-                Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color(0xFFF0F1F3)).padding(20.dp), contentAlignment = Alignment.Center) { Text("Приложите карту к терминалу
-(имитация оплаты)", textAlign = androidx.compose.ui.text.style.TextAlign.Center, color = Ink, fontSize = 17.sp) }
+                Box(Modifier.fillMaxWidth().clip(RoundedCornerShape(14.dp)).background(Color(0xFFF0F1F3)).padding(20.dp), contentAlignment = Alignment.Center) { Text("Приложите карту к терминалу\n(имитация оплаты)", textAlign = androidx.compose.ui.text.style.TextAlign.Center, color = Ink, fontSize = 17.sp) }
                 Button(onClick = onPay, modifier = Modifier.fillMaxWidth().height(56.dp)) { Text("ПОДТВЕРДИТЬ ДЕМО-ОПЛАТУ") }
                 TextButton(onClick = onBack) { Text("Назад к корзине") }
             }
